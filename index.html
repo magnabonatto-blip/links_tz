@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal do Tutor</title>
+  
+  <!-- Fonte Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- API de Login do Google -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- MENU LATERAL -->
+    <aside class="menu">
+      <section class="boas-vindas">
+        <h2 id="saudacao">Olá, Tutor(a)!</h2>
+        <div id="relogio"></div>
+        <div id="info-usuario" class="info-usuario"></div>
+      </section>
+
+      <!-- Botão de Login do Google -->
+      <div id="area-login" class="area-login">
+        <div id="buttonDiv"></div>
+      </div>
+
+      <p class="descricao-portal">Portal unificado de sistemas, relatórios e documentos orientativos.</p>
+          
+      <nav class="nav-links">
+        <a href="#ferramentas">🛠️ Ferramentas</a>
+        <a href="#dashboards">📊 Dashboards & BI</a>
+        <a href="#documentos">📄 Documentos</a> 
+      </nav>
+    </aside>
+
+    <!-- ÁREA PRINCIPAL -->
+    <main class="conteudo">
+
+      <!-- FERRAMENTAS -->
+      <section id="ferramentas" class="secao">
+        <h2>Ferramentas e Formulários</h2>
+        <div class="cards">
+
+          <a class="card" href="https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDk1ZDdkOWEtYzExZS00NTBkLThhMmUtOTk5ZTM4ZDFhMDhm%40thread.v2/0?context=%7b%22Tid%22%3a%22669bb212-e11d-492f-aca0-09df4fa225ad%22%2c%22Oid%22%3a%226e399c60-3318-4271-b3d8-3c1d7feff476%22%7d" target="_blank">
+            <div class="card-icon">🎥</div>
+            <h3>Reunião Semanal</h3>
+            <p>Acesse a sala de reunião no Teams</p>
+          </a>
+
+          <a class="card" href="https://script.google.com/a/macros/escola.pr.gov.br/s/AKfycbw9Tq5vetMEkRjN1ftY-OMEEr_nmv0QVaxTmBPKlCgykAozQo5x498tviYPytgeKxDA/exec" target="_blank">
+            <div class="card-icon">📝</div>
+            <h3>Forms de Visita</h3>
+            <p>Preencha o formulário de acompanhamento</p>
+          </a>
+
+          <a class="card" href="https://script.google.com/a/macros/escola.pr.gov.br/s/AKfycbxwxsY5Gd9WTYScp5Cje9QaHbMgrP8UWSoHh05mlv2bK47mKJPBd4skukxSI1kv-YzRvQ/exec" target="_blank">
+            <div class="card-icon">❄️</div>
+            <h3>Script Ar Condicionado</h3>
+            <p>Acessar automação de climatização</p>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- DASHBOARDS E BI -->
+      <section id="dashboards" class="secao">
+        <h2>Painéis e Indicadores</h2>
+        <div class="cards">
+
+          <a class="card" href="https://lookerstudio.google.com/reporting/9194b059-14fe-4da2-8182-ef62b2c7c8b8" target="_blank">
+            <div class="card-icon">📊</div>
+            <h3>Painel de Visitas</h3>
+            <p>Consulte relatórios e métricas no Looker</p>
+          </a>
+
+          <a class="card" href="https://m365.cloud.microsoft/m365apps/1c4340de-2a85-40e5-8eb0-4f295368978b?auth=2&origindomain=Office&client-request-id=fedebd62-67d4-46c4-85e2-513690d08026" target="_blank">
+            <div class="card-icon">📈</div>
+            <h3>BI 2026 - Tutor Zelador</h3>
+            <p>Relatório de acompanhamento anual</p>
+          </a>
+
+          <a class="card" href="https://lookerstudio.google.com/reporting/2bb00761-6ebb-486f-a48b-34436b8675a0" target="_blank">
+            <div class="card-icon">❄️</div>
+            <h3>Painel Instalação AC</h3>
+            <p>Status das instalações técnicas</p>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- DOCUMENTOS -->
+      <section id="documentos" class="secao">
+        <h2>Documentos e Manuais</h2>
+        <div class="cards">
+
+          <a class="card" href="https://drive.google.com/file/d/1p-V3BGkX4ZJ6DPj0ClMYu_2uyGIa1o3a/view?usp=drive_link" target="_blank">
+            <div class="card-icon">🎨</div>
+            <h3>Manual de Pintura</h3>
+            <p>Diretrizes e especificações técnicas</p>
+          </a>
+
+          <a class="card" href="https://www.fundepar.pr.gov.br/sites/fundepar/arquivos_restritos/files/documento/2024-07/manual_de_manutencao_e_conservacao_-_fundepar_2024_05_07.pdf" target="_blank">
+            <div class="card-icon">🛠️</div>
+            <h3>Manual de Manutenção</h3>
+            <p>PDF oficial Fundepar</p>
+          </a>
+
+          <a class="card" href="https://docs.google.com/document/d/1pH7HlWk8y0XTB2N_erbTT6s6eP1UYK0T8SHeAzvyCxA/edit?usp=sharing" target="_blank">
+            <div class="card-icon">📋</div>
+            <h3>Termo de Referência</h3>
+            <p>Documento editável no Google Docs</p>
+          </a>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
